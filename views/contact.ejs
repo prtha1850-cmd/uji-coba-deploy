@@ -1,0 +1,11 @@
+<%- include('partials/header') %>
+<h1>contact</h1>
+<ul>
+  <% DataSiswa.forEach(DataSiswa => { %>
+    <li>
+      <a href="/DataSiswa/<%= DataSiswa.id %>"><%= DataSiswa.title %></a>
+    </li>
+  <% }) %>
+</ul>
+<%- include('partials/footer') %>
+
